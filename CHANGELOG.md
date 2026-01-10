@@ -1,5 +1,11 @@
 # @changesets/action
 
+## 1.4.11
+
+### Patch Changes
+
+- [`3978f6a`](https://github.com/changesets/action/commit/3978f6ac1f67e1b77beb40ca0785fb42f7afa99f) Thanks [@Itsskell](https://github.com/Itsskell)! - Add Fortify Application Security Testing workflow
+
 ## 1.4.10
 
 ### Patch Changes
